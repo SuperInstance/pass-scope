@@ -6,7 +6,10 @@ use pass_scope::{
 /// First falsifier: a pass with an empty limit refuses.
 #[test]
 fn pass_with_empty_limit_refuses() {
-    assert_eq!(record_pass("shared-gpu-observe", ""), Err(PassError::EmptyLimit));
+    assert_eq!(
+        record_pass("shared-gpu-observe", ""),
+        Err(PassError::EmptyLimit)
+    );
 }
 
 /// A pass that names `shared-gpu-not-a-rate` may be recorded as that named pass only.
