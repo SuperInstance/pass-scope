@@ -1,0 +1,21 @@
+[package]
+name = "pass-scope"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+license = "MIT OR Apache-2.0"
+description = "Refuse a pass record that names no limit and keep a shared-GPU pass from becoming a rate."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/pass-scope"
+homepage = "https://github.com/SuperInstance/pass-scope"
+keywords = ["pass", "limit", "scope"]
+categories = ["development-tools"]
+
+[lib]
+name = "pass_scope"
+path = "src/lib.rs"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
